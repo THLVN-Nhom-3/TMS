@@ -18,7 +18,7 @@ try {
     );
 } catch (PDOException $e) {
     http_response_code(500);
-    exit('Không kết nối được CSDL. Hãy import database.sql và kiểm tra config.php. Chi tiết: '.htmlspecialchars($e->getMessage()));
+    exit('Không kết nối được CSDL. Hãy import tms_db.sql và kiểm tra config.php. Chi tiết: '.htmlspecialchars($e->getMessage()));
 }
 function e($value): string { return htmlspecialchars((string)($value ?? ''), ENT_QUOTES, 'UTF-8'); }
 function go(string $url): never { header('Location: '.$url); exit; }
