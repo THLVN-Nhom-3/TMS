@@ -30,7 +30,7 @@ function show_flash(): void {
     }
 }
 function nav(string $active, string $title): void { ?>
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=e($title)?> | TMS</title><link rel="stylesheet" href="assets/style.css"></head><body><div class="app">
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=e($title)?> | TMS</title><link rel="stylesheet" href="style.css"></head><body><div class="app">
 <aside class="sidebar"><a class="brand" href="index.php"><span class="brand-mark">T</span><span>TMS<small>TIME MANAGEMENT</small></span></a><div class="nav-label">MENU CHÍNH</div><nav class="nav">
 <a class="<?=$active==='home'?'active':''?>" href="index.php">⌂ &nbsp; Trang chủ</a><a class="<?=$active==='tasks'?'active':''?>" href="tasks.php">▤ &nbsp; Công việc</a><a class="<?=$active==='schedule'?'active':''?>" href="schedule.php">▦ &nbsp; Lịch trình</a><a class="<?=$active==='stats'?'active':''?>" href="statistics.php">◔ &nbsp; Thống kê</a></nav><div class="side-bottom">✦ &nbsp; Lập kế hoạch tốt hơn<br><b>Quản lý thời gian hiệu quả.</b></div></aside>
 <main class="main"><div class="topbar"><span class="crumb">TMS / <?=e($title)?></span><div class="user"><span class="avatar">U</span> Người dùng</div></div><?php show_flash(); ?>
